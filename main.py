@@ -5,6 +5,7 @@ ENTRY = "Grandpa hid my good scissors in 1987, so I wrap his Christmas gift in 4
 
 
 def main():
+    # Gate: one line, 1-120 characters, UTF-8 text.
     assert 1 <= len(ENTRY) <= 120, len(ENTRY)
     assert ENTRY.strip()
     out = "/output/entry.txt"
